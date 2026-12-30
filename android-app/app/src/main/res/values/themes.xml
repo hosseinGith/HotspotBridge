@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.HotspotBridge" parent="android:Theme.Material.NoActionBar" />
+</resources>
+

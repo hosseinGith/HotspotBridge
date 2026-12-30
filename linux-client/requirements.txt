@@ -1,0 +1,6 @@
+# HotspotBridge Linux client uses only the Python 3 standard library.
+# No PyPI / pip packages are required.
+#
+# System dependencies on Arch Linux:
+#   sudo pacman -S python iproute2 pipewire pipewire-pulse libpulse
+

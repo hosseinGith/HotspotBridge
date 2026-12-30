@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">HotspotBridge</string>
+    <string name="notification_channel_service">Bridge Service</string>
+    <string name="notification_channel_service_desc">Persistent notification while the HotspotBridge control server is running</string>
+    <string name="notification_channel_pairing">Pairing Requests</string>
+    <string name="notification_channel_pairing_desc">Alerts when a device requests permission to connect to HotspotBridge</string>
+    <string name="accessibility_service_label">HotspotBridge Input Control</string>
+    <string name="accessibility_service_description">Allows touch, swipe, navigation, and text input ONLY during user-approved HotspotBridge screen_control sessions. Disabled automatically when no approved session is active.</string>
+    <string name="notification_channel_screen">Screen Capture</string>
+    <string name="notification_channel_screen_desc">Active while HotspotBridge streams screen video in Standalone mode</string>
+</resources>
+

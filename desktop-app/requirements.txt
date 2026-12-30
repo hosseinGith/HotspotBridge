@@ -1,0 +1,12 @@
+# HotspotBridge Desktop GUI dependencies
+PySide6>=6.6
+
+# Windows WASAPI system audio loopback (not needed on Linux PipeWire/PulseAudio)
+PyAudioWPatch>=0.2.12.6; sys_platform == "win32"
+
+# Optional fallback loopback library on Windows
+# soundcard>=0.4.2; sys_platform == "win32"
+
+# Optional: for building standalone binaries with build_executable.py
+# pyinstaller>=6.0
+

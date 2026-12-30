@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=HotspotBridge Desktop
+Comment=Authenticated local hotspot audio & screen bridge for Android
+Exec=/bin/bash -c 'cd /REPLACE/WITH/PATH/TO/HotspotBridge/desktop-app && ./run_linux.sh'
+Terminal=false
+Categories=Network;AudioVideo;Utility;
+StartupNotify=true
+

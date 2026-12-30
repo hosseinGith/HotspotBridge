@@ -1,0 +1,31 @@
+# Gradle & Android build outputs
+.gradle/
+**/build/
+android-app/local.properties
+local.properties
+*.apk
+*.aab
+*.iml
+.idea/
+*.jks
+*.keystore
+
+# Python & Desktop packaging outputs
+__pycache__/
+*.pyc
+.venv/
+.venv-build/
+desktop-app/dist/
+desktop-app/build/
+
+# Local runtime config / secrets
+.env
+known_hosts.json
+settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Unrelated local workspace folder
+i13-midnight-theme/
